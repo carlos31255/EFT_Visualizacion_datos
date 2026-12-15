@@ -1,8 +1,8 @@
-# StreamView Analytics — EV3 / EP5
+# StreamView Analytics — EFT
 
 Proyecto de Visualización de Datos (ADY1104). La base de trabajo es la integración de películas y series desarrollada y validada en EV2. EV1 no se utiliza como referencia para las correcciones de esta entrega.
 
-Repositorio: https://github.com/carlos31255/EV3_Visualizacion_datos
+Repositorio: https://github.com/carlos31255/EFT_Visualizacion_datos
 
 ## Problema y audiencia
 
@@ -46,7 +46,7 @@ Variables centrales: identificador, tipo, título, año, géneros, países, idio
 | `notebooks/02_eda_visualizaciones.ipynb` | EDA, ocho gráficos G1–G8 y controles de consistencia |
 | `images/` | Ocho PNG generados por el notebook EDA |
 | `dashboard/` | PDF del dashboard y capturas de sus tres páginas |
-| `reports/` | `informe_ejecutivo_EV3.pdf` (informe ejecutivo) y `EV3_Streamview.pptx` (resumen ejecutivo) |
+| `reports/` | `Informe_Ejecutivo_ADY1104_EFT_StreamView.pdf` (informe ejecutivo) y `Presentacion_EFT_ADY1104_StreamView.pptx` (presentación) |
 | `glosario.md` | Definiciones de variables, métricas y limitaciones |
 | `requirements.txt` | Dependencias Python |
 
@@ -60,7 +60,9 @@ Dashboard interactivo en Looker Studio: [abrir dashboard](https://datastudio.goo
 | 2 | Géneros, calidad y países | Exploración para priorizar adquisiciones | `dashboard/2.Generos_Y_Mercado.png` |
 | 3 | Títulos e inversión | Títulos, directores y retorno | `dashboard/3.Titulos_E_Inversion.png` |
 
-Exportación completa del dashboard: `dashboard/EV3_dashboard.pdf`.
+Exportación completa del dashboard: `dashboard/ET_dashboard.pdf`.
+
+Infografía de la versión anterior del proyecto: [abrir infografía](https://datastudio.google.com/u/0/reporting/598793da-33a9-405f-86dc-8e0d717c4835/page/fsmAG).
 
 Interacciones: filtros sincronizados entre páginas y botones de navegación numerados. Looker Studio no ofrece drill-through nativo, por lo que no se declara como implementado.
 
@@ -169,7 +171,7 @@ Estos valores son referencias del dataset base, no metas de negocio.
 
 - Los datos no incluyen reproducciones, por lo que no se mide consumo real.
 - Los datos financieros existen solo para películas (22,13 % de cobertura).
-- Las conclusiones del dashboard son texto fijo y no cambian con los filtros; cada una declara su alcance.
+- Las conclusiones del dashboard cambian con los filtros; se calculan con fórmulas largas en Looker Studio y declaran su alcance.
 - Looker Studio no ofrece drill-through nativo.
 
 ## Documentación complementaria
